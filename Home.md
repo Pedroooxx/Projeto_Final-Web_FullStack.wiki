@@ -1,7 +1,6 @@
 # Seja bem-vindo ao meu Projeto Fullstack!
 
-![Pagina Inicial 1](https://github.com/user-attachments/assets/f1381956-5c26-4cbb-9f56-6dae0beb22e9)
-![Pagina de Personagens](https://github.com/user-attachments/assets/55c63800-f004-46ff-b054-831b8bc093b4)
+![Paginas](https://github.com/user-attachments/assets/079f9e9c-7d8f-427e-a176-9e0d92b3f958)
 
 ## API Fullstack de gerenciamento de personagens da Série **Game of Thrones!**
 
